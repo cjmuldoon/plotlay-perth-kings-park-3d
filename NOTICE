@@ -1,0 +1,20 @@
+Kings Park and the city in 3D. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  The buildings are made from OpenStreetMap, which is under the Open Database Licence, so higher-than-memorial.geojson
+  and route.geojson are licensed under the Open Database Licence 1.0 (LICENSE-DATA). Please credit: "Kings Park and the
+  city in 3D: Plotlay (getplotlay.com), from OpenStreetMap contributors and Geoscience Australia".
+  perth-suburb-abs-2021.geojson: Australian Bureau of Statistics, ASGS Edition 3 (2021), CC BY 4.0.
+  check-published-100m.csv: published heights from Wikipedia, List of tallest buildings in Perth, CC BY-SA 4.0.
+
+VISUALS (visuals/)
+  Produced Works, licensed under Creative Commons Attribution 4.0 International. Keep this credit with them:
+  "Plotlay (getplotlay.com). Buildings and trees: (c) OpenStreetMap contributors, ODbL. Ground: (c) Commonwealth of
+  Australia (Geoscience Australia), CC BY 4.0, via Mapterhorn. Suburb boundary: ABS, CC BY 4.0. Aerial photo: Esri
+  World Imagery."
+
+UPSTREAM SOURCES
+  OpenStreetMap: (c) OpenStreetMap contributors, Open Database Licence 1.0, https://www.openstreetmap.org/copyright.
+  Ground heights: (c) Commonwealth of Australia (Geoscience Australia) 5 m LiDAR DEM, CC BY 4.0, via Mapterhorn
+    (https://mapterhorn.com/attribution).
+  The aerial photo is shown in the pictures only; it is not in the data files.

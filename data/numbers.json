@@ -1,0 +1,120 @@
+{
+ "place": "Kings Park and the city, Perth",
+ "centre": [
+  -31.9535,
+  115.8575
+ ],
+ "radius_m": 2000,
+ "buildings": 6717,
+ "trees": 5614,
+ "windows_desktop": 145963,
+ "memorial": [
+  -31.9608419,
+  115.8446558
+ ],
+ "memorial_ground_m": 60.4,
+ "memorial_ground_sources": {
+  "Plotlay bare-earth tiles (Geoscience Australia 5 m LiDAR via Mapterhorn)": 60.4,
+  "ExploreOz, State War Memorial": 60.09,
+  "Komoot, State War Memorial": 60
+ },
+ "count_suburb": 56,
+ "count_suburb_estimated": 0,
+ "footprints_suburb": 88,
+ "count_suburb_eye_1_6m": 52,
+ "count_place": 163,
+ "count_place_estimated": 32,
+ "lookout": [
+  -31.9591168,
+  115.8442934
+ ],
+ "lookout_ground_m": 59.7,
+ "lookout_count_suburb": 57,
+ "within_1_5m_of_level": 4,
+ "tallest": [
+  {
+   "name": "Central Park",
+   "roof_m": 263.3,
+   "height_m": 249
+  },
+  {
+   "name": "Brookfield Place",
+   "roof_m": 231,
+   "height_m": 234
+  },
+  {
+   "name": "Palace Tower",
+   "roof_m": 226.4,
+   "height_m": 214
+  },
+  {
+   "name": "EQ West",
+   "roof_m": 188.4,
+   "height_m": 186
+  },
+  {
+   "name": "QV1 Plaza",
+   "roof_m": 182.1,
+   "height_m": 163
+  }
+ ],
+ "published_100m_in_suburb": 24,
+ "published_missing_from_count": [
+  [
+   "NV Apartments",
+   100
+  ]
+ ],
+ "at_least": 57,
+ "published_shorter_in_osm": [
+  [
+   "Mia Yellagonga Tower 3",
+   141,
+   130
+  ],
+  [
+   "The Switch",
+   124.8,
+   62
+  ],
+  [
+   "Vue Tower",
+   112.7,
+   89
+  ],
+  [
+   "Equus",
+   111,
+   53
+  ],
+  [
+   "Westin Hotel",
+   107,
+   98
+  ],
+  [
+   "Telstra Exchange",
+   106,
+   68
+  ],
+  [
+   "100 St Georges Terrace",
+   103,
+   74
+  ]
+ ],
+ "drawn_m": 2567,
+ "flown_m": 2553,
+ "flight_s": 16.0,
+ "flight_height_m": 130,
+ "flight_speed_ms": 160,
+ "drawn_points": 18,
+ "measured": "2026-11-28",
+ "sources": {
+  "count": "Plotlay 3D view, Higher than from the memorial pin inside the ABS suburb of Perth",
+  "heights": "OpenStreetMap through Plotlay's Protomaps tiles: the height tag, or floors at about 3 m each where only floors are mapped",
+  "ground": "Plotlay bare-earth tiles: Geoscience Australia 5 m LiDAR DEM via Mapterhorn, CC BY 4.0",
+  "suburb": "ABS ASGS 2021 Suburbs and Localities, Perth (WA) SAL 51230, CC BY 4.0",
+  "published": "Wikipedia, List of tallest buildings in Perth (completed, 100 m and over), read 28 Nov 2026"
+ }
+}
